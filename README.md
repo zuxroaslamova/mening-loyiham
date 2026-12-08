@@ -1,0 +1,1 @@
+Mening birinchi Git loyiham
